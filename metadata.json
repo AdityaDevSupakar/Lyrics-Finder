@@ -1,0 +1,5 @@
+{
+  "name": "Samrat Lyrics Finder",
+  "description": "A web application that uses the API to find song lyrics, translations, and detailed information like film, singer, composer, and lyricist.",
+  "requestFramePermissions": []
+}
